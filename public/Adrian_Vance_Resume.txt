@@ -1,0 +1,21 @@
+ADRIAN VANCE
+Senior Full-Stack & Frontend Engineer
+Singapore (Open to Global Remote) | hello@adrianvance.dev | github.com/adrianvance
+
+SUMMARY
+Senior Full-Stack & Frontend Engineer with 7+ years of experience designing and engineering
+high-throughput web applications, real-time cloud observability interfaces, and institutional
+fintech platforms.
+
+EXPERIENCE
+- Staff Frontend Engineer, Helios Cloud Systems (2024 - Present)
+- Senior Full-Stack Engineer, Northstar Financial Labs (2022 - 2024)
+- Full-Stack Web Engineer, Vektor Digital Studio (2020 - 2022)
+- Junior Frontend Developer, Karsa Interactive (2019 - 2020)
+
+EDUCATION
+- Executive Certificate in Distributed Cloud Systems, ETH Zurich (2023)
+- B.Sc. in Computer Science, Institut Teknologi Bandung (2015 - 2019), GPA 3.86/4.00
+- High School Diploma - Science & Informatics Track, SMAN 3 Bandung (2012 - 2015)
+
+(Replace public/Adrian_Vance_Resume.txt with your own PDF resume and update resumeUrl in src/data/portfolio.js.)
