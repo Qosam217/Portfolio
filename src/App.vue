@@ -120,7 +120,7 @@ onBeforeUnmount(() => {
 
       <footer class="site-footer">
         <span class="footer-brand">© {{ new Date().getFullYear() }} {{ profile.name }}</span>
-        <span class="footer-meta">Portfolio · Static Vue Build</span>
+        <span class="footer-meta">Portfolio</span>
       </footer>
     </main>
 
